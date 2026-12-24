@@ -80,6 +80,28 @@ document.addEventListener('click',function(event){
 });
 })();</script>
     <meta charset="UTF-8">
+  <style id="public-mode">
+  /* إخفاء جميع أزرار التخصيص ولوحة التحكم وعناصر الإدارة عن العامة */
+  [onclick*="openCustomizer"],
+  #modal-edit-pillar-btn,
+  #customizer-backdrop,
+  #customizer-drawer,
+  #social-links-row > p,
+  #toggle-suggestions-btn,
+  [onclick*="exportSuggestionsCSV"],
+  #suggestions-list-wrapper,
+  #suggestions div.border-t.border-slate-200 {
+    display: none !important;
+  }
+
+  /* توسيط شعار الفوتر ومحاذاة زر إغلاق نافذة المحور بعد إخفاء أزرار التعديل */
+  footer .border-b {
+    justify-content: center !important;
+  }
+  #pillar-modal .flex.items-center.justify-between.pt-2 {
+    justify-content: flex-end !important;
+  }
+</style>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>حملة المرشح سعدي وليد | المجلس الأعلى للشباب 2027–2031</title>
 
