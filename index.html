@@ -102,6 +102,15 @@ document.addEventListener('click',function(event){
     justify-content: flex-end !important;
   }
 </style>
+  <script>
+  document.addEventListener('DOMContentLoaded', function () {
+    if (typeof siteData !== 'undefined' && siteData.profile) {
+      siteData.profile.facebook = 'https://www.facebook.com/share/1E5yhKKV6E/?mibextid=wwXIfr';
+      siteData.profile.telegram = 'https://t.me/OUAXLID';
+      if (typeof renderContact === 'function') renderContact();
+    }
+  });
+</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>حملة المرشح سعدي وليد | المجلس الأعلى للشباب 2027–2031</title>
 
